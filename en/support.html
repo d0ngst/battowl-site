@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support – BattOwl</title>
+<link rel="alternate" hreflang="de" href="https://d0ngst.github.io/battowl-site/support.html">
+<link rel="alternate" hreflang="en" href="https://d0ngst.github.io/battowl-site/en/support.html">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<p class="lang"><a href="../support.html" lang="de" hreflang="de">Deutsch</a></p>
+<h1>Support</h1>
+<p class="updated">Help with BattOwl for iPhone, iPad, Apple Watch and Mac.</p>
+<p>Questions, feedback, or found a problem? Write to us: <a href="mailto:battowl-info@maru-net.de">battowl-info@maru-net.de</a></p>
+<h2>Frequently asked questions</h2>
+<h3>Why does the watch show an older level?</h3>
+<p>watchOS decides how often BattOwl may measure in the background. Put the BattOwl complication on the watch face you are currently using. Only then does the watch measure reliably in the background, though not to the minute. In Low Power Mode, the watch measures less often. Every device shows when it was last measured.</p>
+<h3>Why does my iPhone or iPad only measure while the app is open?</h3>
+<p>Usually one of these is the reason:</p>
+<ul>
+<li>Low Power Mode is on. It severely limits measuring in the background.</li>
+<li>Background App Refresh is off. You’ll find it in the device’s settings under “General”.</li>
+<li>You swiped BattOwl away in the app switcher. iOS then wakes the app again only after you have opened it.</li>
+</ul>
+<p>A warning may then be late or not appear at all. On iPhone and iPad, it is therefore best to set up an automation in the Shortcuts app that warns you when the battery is low. BattOwl shows you how under “Settings” &rarr; “Set up automation”.</p>
+<h3>How do I set up the warnings?</h3>
+<p>On your iPhone or Mac, you choose a limit for each device in BattOwl’s settings, including the watch. On the iPad you set the limits for the iPad and the Mac. When a device falls below its limit, you get a notification. Notifications must be allowed for BattOwl. If you use the automation, you set its percentage in the Shortcuts app.</p>
+<h3>Why doesn’t BattOwl warn me at night?</h3>
+<p>Because of quiet hours. They are on by default, from 10:45 pm to 6:45 am. During that time BattOwl sends no low-battery warnings, unless you asked to be reminded again. The night warning follows your bedtime, not quiet hours. You can change quiet hours or turn them off in the settings.</p>
+<h3>What is the night warning?</h3>
+<p>BattOwl estimates how much charge your watch loses overnight and warns you before bedtime if it probably won’t last until morning. You set bedtime and alarm in the settings.</p>
+<h3>Where does the AirPods level come from?</h3>
+<p>From the Mac, as long as BattOwl is running there. The app checks about every five minutes and remembers the last level. Without a Mac, BattOwl does not show AirPods.</p>
+<h3>How do I add the widgets on the Mac?</h3>
+<p>Right-click the desktop, choose “Edit Widgets…” and search for “BattOwl”. There are small and medium widgets.</p>
+<h3>My Mac uses a different Apple Account than my iPhone. Does that work?</h3>
+<p>Yes. By default BattOwl uses the account the Mac is signed in to iCloud with. If your iPhone and watch belong to another account, open the settings of the Mac app and choose “Use a Different Apple Account…” under “iCloud Account”. “Use This Mac’s Account Again” undoes this.</p>
+<h3>How do I delete my data?</h3>
+<ul>
+<li><strong>Measurement log:</strong> on iPhone and iPad in BattOwl under “Settings” &rarr; “Measurement log”, using the trash button. This deletes the readings on this device. The latest readings of your other devices come back from iCloud with the next sync.</li>
+<li><strong>iPhone, iPad and Apple Watch:</strong> delete the app on the device.</li>
+<li><strong>Mac:</strong> if you used a different Apple Account, first choose “Use This Mac’s Account Again”. This deletes the stored sign-in. Then delete the app. Its data may remain on the Mac. In Finder, hold down the Option key and choose “Go” &rarr; “Library”. You can delete the BattOwl folders in “Containers” and “Group Containers”.</li>
+<li><strong>iCloud:</strong> in your device’s iCloud settings, where you manage storage, under “BattOwl”. Delete the app on all devices first, otherwise it creates new data with the next reading. If you used a different Apple Account on the Mac, delete the data in both accounts.</li>
+</ul>
+<h2>Privacy</h2>
+<p>You can read our privacy policy <a href="privacy.html">here</a>.</p>
+<nav><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+</main>
+</body>
+</html>

@@ -4,27 +4,46 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Support – BattOwl</title>
+<link rel="alternate" hreflang="de" href="https://d0ngst.github.io/battowl-site/support.html">
+<link rel="alternate" hreflang="en" href="https://d0ngst.github.io/battowl-site/en/support.html">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
+<p class="lang"><a href="en/support.html" lang="en" hreflang="en">English</a></p>
 <h1>Support</h1>
 <p class="updated">Hilfe rund um BattOwl für iPhone, iPad, Apple Watch und Mac.</p>
-<p>Fragen, Feedback oder ein Problem gefunden? Schreib uns:</p>
-<p><a href="mailto:battowl-info@maru-net.de">battowl-info@maru-net.de</a></p>
+<p>Fragen, Feedback oder ein Problem gefunden? Schreib uns: <a href="mailto:battowl-info@maru-net.de">battowl-info@maru-net.de</a></p>
 <h2>Häufige Fragen</h2>
-<h2>Warum zeigt die Watch einen älteren Stand?</h2>
-<p>Die Watch meldet ihren Akkustand, wenn die Watch-App oder die Komplikation läuft. Wie oft watchOS das erlaubt, bestimmt das System. Mit der BattOwl-Komplikation auf dem Zifferblatt wird der Stand am häufigsten aktualisiert. Unter jedem Gerät steht, wie lange die Messung her ist.</p>
-<h2>Wie stelle ich die Warnstufen ein?</h2>
-<p>In den Einstellungen legst du für jedes Gerät eine eigene Grenze fest. Fällt ein Gerät darunter, bekommst du eine Mitteilung. Eine Ruhezeit hält dich in der Nacht in Ruhe.</p>
-<h2>Was ist die Nachtwarnung?</h2>
-<p>BattOwl schätzt, wie viel Akku deine Watch über die Nacht verliert, und sagt dir am Abend, ob es bis zum Morgen reicht. Du stellst Schlafenszeit und Aufstehzeit in den Einstellungen ein.</p>
-<h2>Wie füge ich die Widgets am Mac hinzu?</h2>
-<p>Rechtsklick auf den Schreibtisch, „Widgets bearbeiten …“ wählen und nach „BattOwl“ suchen. Es gibt Kacheln in klein und mittelgroß.</p>
-<h2>Der Mac ist nicht bei iCloud angemeldet. Geht BattOwl trotzdem?</h2>
-<p>Ja. In den Einstellungen der Mac-App erscheint dann der Abschnitt „iCloud-Login“. Dort meldest du dich in einem Fenster mit deiner Apple-ID an, damit der Mac die Werte der anderen Geräte sieht.</p>
-<h2>Wie lösche ich meine Daten?</h2>
-<p>Lösche die App auf deinen Geräten. Die abgeglichenen Werte liegen in deiner privaten iCloud; du entfernst sie unter „Einstellungen“ &rarr; „Apple-ID“ &rarr; „iCloud“ &rarr; „Speicher verwalten“ &rarr; „BattOwl“. Auf dem Mac liegt die Anmeldung des iCloud-Logins im Schlüsselbund; „Abmelden“ in den Einstellungen löscht sie.</p>
+<h3>Warum zeigt die Watch einen älteren Stand?</h3>
+<p>Wie oft BattOwl im Hintergrund messen darf, bestimmt watchOS. Leg die BattOwl-Komplikation auf das Zifferblatt, das du gerade nutzt. Nur dann misst die Watch im Hintergrund zuverlässig, wenn auch nicht auf die Minute. Im Stromsparmodus der Watch misst sie seltener. Bei jedem Gerät steht, wann es zuletzt gemessen wurde.</p>
+<h3>Warum misst iPhone oder iPad nur, wenn die App offen ist?</h3>
+<p>Meist ist eins davon der Grund:</p>
+<ul>
+<li>Der Stromsparmodus ist an. Er schränkt das Messen im Hintergrund stark ein.</li>
+<li>Die Hintergrundaktualisierung ist aus. Du findest sie in den Einstellungen des Geräts unter „Allgemein“.</li>
+<li>Du hast BattOwl im App-Umschalter nach oben gewischt. Dann weckt iOS die App erst wieder, wenn du sie geöffnet hast.</li>
+</ul>
+<p>Eine Warnung kann sich dadurch verspäten oder ausbleiben. Richte deshalb am iPhone und iPad in der App Kurzbefehle eine Automation ein, die bei niedrigem Akku warnt. Die Anleitung steht in BattOwl unter „Einstellungen“ &rarr; „Automation einrichten“.</p>
+<h3>Wie stelle ich die Warnungen ein?</h3>
+<p>Am iPhone oder Mac legst du in den Einstellungen von BattOwl für jedes Gerät eine Grenze fest, auch für die Watch. Am iPad stellst du die Grenzen für das iPad und den Mac ein. Fällt ein Gerät darunter, bekommst du eine Mitteilung. Dafür müssen Mitteilungen für BattOwl erlaubt sein. Nutzt du die Automation, stellst du ihren Prozentwert in der App Kurzbefehle ein.</p>
+<h3>Warum warnt BattOwl nachts nicht?</h3>
+<p>Wegen der Ruhezeit. Sie ist anfangs eingeschaltet, von 22:45 bis 6:45 Uhr. In dieser Zeit schickt BattOwl keine Akkuwarnungen, außer du hast dich selbst noch einmal erinnern lassen. Die Nachtwarnung richtet sich nach der Schlafenszeit, nicht nach der Ruhezeit. In den Einstellungen kannst du die Ruhezeit ändern oder ausschalten.</p>
+<h3>Was ist die Nachtwarnung?</h3>
+<p>BattOwl schätzt, wie viel Akku deine Watch über Nacht verliert, und warnt dich vor der Schlafenszeit, wenn es voraussichtlich nicht bis zum Morgen reicht. Schlafenszeit und Wecker stellst du in den Einstellungen ein.</p>
+<h3>Woher kommt der Stand der AirPods?</h3>
+<p>Vom Mac, solange BattOwl dort läuft. Die App schaut etwa alle fünf Minuten nach und merkt sich den letzten Stand. Ohne Mac zeigt BattOwl keine AirPods.</p>
+<h3>Wie füge ich die Widgets am Mac hinzu?</h3>
+<p>Klick mit der rechten Maustaste auf den Schreibtisch, wähle „Widgets bearbeiten …“ und such nach „BattOwl“. Es gibt kleine und mittelgroße Widgets.</p>
+<h3>Mein Mac nutzt einen anderen Apple Account als mein iPhone. Geht das?</h3>
+<p>Ja. Normalerweise nutzt BattOwl den Account, mit dem der Mac bei iCloud angemeldet ist. Gehören iPhone und Watch zu einem anderen Account, wähle in den Einstellungen der Mac-App unter „iCloud-Account“ den Punkt „Anderen Apple Account verwenden …“. Mit „Wieder den Account dieses Macs verwenden“ machst du das rückgängig.</p>
+<h3>Wie lösche ich meine Daten?</h3>
+<ul>
+<li><strong>Messprotokoll:</strong> Am iPhone und iPad in BattOwl unter „Einstellungen“ &rarr; „Messprotokoll“ über den Papierkorb. Das löscht die Messwerte auf diesem Gerät. Die neuesten Werte deiner anderen Geräte kommen beim nächsten Abgleich wieder aus iCloud.</li>
+<li><strong>iPhone, iPad und Watch:</strong> Lösch die App auf dem Gerät.</li>
+<li><strong>Mac:</strong> Hast du einen anderen Apple Account verwendet, wähle zuerst „Wieder den Account dieses Macs verwenden“. Das löscht die gespeicherte Anmeldung. Lösch danach die App. Ihre Daten können auf dem Mac zurückbleiben. Halte dann im Finder die Wahltaste gedrückt und wähle „Gehe zu“ &rarr; „Library“. In „Containers“ und „Group Containers“ kannst du die Ordner von BattOwl löschen.</li>
+<li><strong>iCloud:</strong> In den iCloud-Einstellungen deines Geräts bei der Speicherverwaltung unter „BattOwl“. Lösch vorher die App auf allen Geräten, sonst legt sie beim nächsten Messen neue Daten an. Hast du am Mac einen anderen Apple Account verwendet, lösch die Daten in beiden Accounts.</li>
+</ul>
 <h2>Datenschutz</h2>
 <p>Unsere Datenschutzerklärung findest du <a href="datenschutz.html">hier</a>.</p>
 <nav><a href="index.html">Start</a><a href="support.html">Support</a><a href="datenschutz.html">Datenschutz</a></nav>
